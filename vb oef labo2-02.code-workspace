@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "../../webtech/labo-02"
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501
+	}
+}
