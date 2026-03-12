@@ -1,0 +1,30 @@
+header img {
+    width: 120px;   /* pas dit aan naar gewenste grootte */
+    height: auto;   /* behoudt juiste verhoudingen */
+    margin-bottom: 10px;
+
+}
+
+header nav a {
+    display: block;
+    margin: 5px 0;
+    color: black;
+}
+
+header, .web, .products {
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+body {
+    background-color: rgb(222, 222, 179);
+    font-family: Serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: black;
+    
+
+}

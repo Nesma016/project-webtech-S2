@@ -1,0 +1,46 @@
+.container {
+    background: #d8d4b6;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 500px;
+    display: flex;
+}
+
+
+.description, .product-details {
+    align-self: flex-start; 
+    width: 100%;          
+    text-align: center;
+}
+
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0 0 20px 0;
+}
+
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;              
+    width: 100%;
+    margin-top: 20px;
+}
+
+
+.cart-btn, .wish-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.cart-btn { background-color: #d1a067; color: white; }
+.wish-btn { background-color: #5b6d3f; color: white; }

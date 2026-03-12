@@ -1,0 +1,76 @@
+
+
+
+.shop-btn {
+background-color: rgb(201, 192, 192);
+color: black;
+border: none;
+padding: 10px, 20px;
+border-radius: 5px;
+font-weight: bold;
+cursor: pointer;
+}
+
+.product-card {
+position: relative;
+margin-bottom: 20px;
+border-radius: 15px;
+overflow: hidden;
+margin-left: 20px;
+}
+
+.product-card img {
+    width: 100%;
+    display: block;
+    border-radius: 15px;
+}
+
+.product-info {
+    position: absolute;
+    bottom: 15px;
+    left: 5%;
+    width: 90%;
+    background: rgb(209, 196, 196);
+    padding: 10px 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.product-info h3 { margin: 0; font-size: 14px; }
+.product-info p { margin: 0; font-size: 14px; color: gray; }
+
+/* About Sectie */
+.about-footer {
+    margin-top: 50px;
+    position: relative;
+    width: 90%;
+    max-width: 400px;
+    padding-bottom: 50px;
+}
+
+.about-box {
+    background: white;
+    border-radius: 8px;
+    box-sizing: border-box;
+    padding: 40px 20px 20px;
+    text-align: center;
+    font-size: 14px;
+    margin-left: 20px;
+}
+
+.profile-pic {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid white;
+}
+
+.profile-pic img { width: 100%; }
