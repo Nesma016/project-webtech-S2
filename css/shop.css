@@ -1,0 +1,303 @@
+/* --- Algemene Basis --- */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f8f9f5;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* --- De Shopping Sectie (Grid voor de asides) --- */
+.shopping {
+    display: grid;
+    /* Maakt twee gelijke kolommen voor de asides */
+    grid-template-columns: 1fr 1fr; 
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 50px auto;
+}
+
+/* Responsiviteit: Asides onder elkaar op kleinere schermen */
+@media (max-width: 850px) {
+    .shopping {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* De Aside Kaders (Winkelmandje & Wishlist) */
+aside.shopping-cart, 
+aside.wishlist {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    border: 2px solid #e0e6d6; /* Kader lijn */
+    display: flex;
+    flex-direction: column;
+    min-height: 150px;
+}
+
+aside h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    color: #4a5d23; /* Natuurlijk groen */
+    border-bottom: 2px solid #f0f4e8;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+/* Items binnen de asides - Uitgelijnd met Grid */
+.shopping-item, .wishlist-item {
+    display: grid;
+    /* Afbeelding | Naam | Prijs | Verwijderknop */
+    grid-template-columns: 60px 1fr auto auto;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+.shopping-item:hover, .wishlist-item:hover {
+    border-color: #5b6b3c;
+    transform: translateX(5px);
+}
+
+.shopping-item img, .wishlist-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.shopping-item span, .wishlist-item span {
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Verwijderknop (X) */
+.remove {
+    background: #fff0f0;
+    color: #d9534f;
+    border: 1px solid #fbcaca;
+    border-radius: 6px;
+    cursor: pointer;
+    padding: 5px 12px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.remove:hover {
+    background: #d9534f;
+    color: white;
+}
+
+/* --- Producten Sectie --- */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background: white;
+    border-radius: 16px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.08);
+}
+
+.image-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.wishlist-btn, .cart-btn {
+    position: absolute;
+    top: 12px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.95);
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: all 0.2s ease;
+}
+
+.wishlist-btn { right: 62px; }
+.cart-btn { right: 12px; }
+
+.wishlist-btn:hover, .cart-btn:hover {
+    background: #5b6b3c;
+    color: white;
+    transform: scale(1.1);
+}
+
+.product-info h3 {
+    margin: 20px 0 8px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.price {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #5b6b3c;
+}
+
+@media (min-width: 1440px) {
+
+    main {
+        max-width: 1400px;
+        margin: 3em auto;
+        display: flex;
+        align-items: flex-start;
+        gap: 3em;
+    }
+
+    /* PRODUCTEN LINKS */
+
+    .products {
+        width: 75%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5em;
+        margin: 0;
+    }
+
+    .product-card {
+        background: transparent;
+        box-shadow: none;
+        padding: 0;
+        overflow: hidden;
+        position: relative;
+        border-radius: 10px;
+    }
+
+    .image-wrapper {
+        position: relative;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .image-wrapper img {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .wishlist-btn,
+    .cart-btn {
+        display: none;
+    }
+
+    .product-info {
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+        right: 10px;
+        background: rgba(255,255,255,0.92);
+        border-radius: 8px;
+        padding: .7em;
+        text-align: left;
+    }
+
+    .product-info h3 {
+        margin: 0;
+        font-size: 1rem;
+        font-weight: bold;
+        color: black;
+    }
+
+    .price {
+        position: absolute;
+        right: 15px;
+        bottom: 12px;
+        color: black;
+        font-size: .95rem;
+    }
+
+    /* WINKELMANDJE + WISHLIST RECHTS */
+
+    .shopping {
+        width: 25%;
+        display: flex;
+        flex-direction: column;
+        gap: 2em;
+        margin: 0;
+    }
+
+    aside.shopping-cart,
+    aside.wishlist {
+        background: #f5f2df;
+        border: none;
+        border-radius: 10px;
+        box-shadow: none;
+        padding: 1.5em;
+        min-height: 250px;
+    }
+
+    aside h2 {
+        margin-top: 0;
+        margin-bottom: 1.5em;
+        border-bottom: none;
+        color: black;
+        font-size: 1.3rem;
+    }
+
+    .shopping-item,
+    .wishlist-item {
+        background: transparent;
+        border: none;
+        padding: 0;
+        margin-bottom: 1em;
+        display: grid;
+        grid-template-columns: 35px 1fr auto;
+        gap: .8em;
+        align-items: center;
+    }
+
+    .shopping-item img,
+    .wishlist-item img {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .shopping-item span,
+    .wishlist-item span {
+        font-size: .9rem;
+    }
+
+    .remove {
+        display: none;
+    }
+
+}

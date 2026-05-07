@@ -1,30 +1,85 @@
-header img {
-    width: 120px;   /* pas dit aan naar gewenste grootte */
-    height: auto;   /* behoudt juiste verhoudingen */
-    margin-bottom: 10px;
+* {
+  box-sizing: border-box;
+}
 
+img {
+  max-width: 100%;
+}
+
+header img {
+  width: 7em; /* pas dit aan naar gewenste grootte */
+  height: auto; /* behoudt juiste verhoudingen */
+  margin-bottom: 1em;
+}
+header {
+  text-align: center;
+  padding: 1em 0;
 }
 
 header nav a {
-    display: block;
-    margin: 5px 0;
-    color: black;
+  display: block;
+  margin: 0.5em 0;
+  color: black;
+}
+header nav a:hover {
+  text-decoration: none;
 }
 
-header, .web, .products {
-    width: 90%;
-    max-width: 500px;
-    text-align: center;
+header,
+.web,
+.products {
+  text-align: center;
 }
 
 body {
-    background-color: rgb(222, 222, 179);
-    font-family: Serif;
-    margin: 0;
+  background-color: rgb(222, 222, 179);
+  font-family: Serif;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: black;
+}
+footer {
+  margin-top: 3em;
+  padding: 2em;
+  font-size: 0.8rem;
+}
+@media (min-width: 768px) {
+
+  header {
     display: flex;
-    flex-direction: column;
+    justify-content: space-between;
     align-items: center;
-    color: black;
-    
+    padding: 1em 3em;
+    width: 100%;
+  }
+
+  header img {
+    width: 7rem;
+    height: auto;
+    margin-bottom: 0;
+  }
+
+  nav {
+    display: flex;
+    gap: 2em;
+  }
+
+  nav a {
+    margin: 0;
+    text-decoration: none;
+  }
+
+  .search-bar input {
+    padding: 0.5em;
+  }
+   footer {
+    width: 100%;
+    text-align: center;
+    padding: 2em;
+    margin-top: 3em;
+    font-size: 0.9rem;
+  }
 
 }

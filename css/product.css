@@ -1,0 +1,187 @@
+
+.container {
+    background: #d8d4b6;
+    margin: 3em auto;
+    padding: 3em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+
+.back-link {
+    align-self: flex-start;
+    margin-bottom: 1em;
+    text-decoration: none;
+    color: #4a4a4a;
+    font-size: 0.9rem;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+h1 {
+
+    font-size: 3em;
+    margin-bottom: 2em;
+    text-align: center;
+    color: #2c2c2c;
+}
+
+/* Afbeelding styling */
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+figure img {
+    border-radius: .5em;
+    transition: transform 0.3s ease;
+}
+
+
+figure img:hover {
+    transform: scale(1.02);
+}
+
+figcaption {
+    align-self: flex-start;
+    font-size: 0.75rem;
+    color: #555;
+    margin-top: .5em;
+}
+
+/* Tekstuele content */
+.description {
+    text-align: center;
+    margin-top: 2em;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+.product-details {
+    margin-top: 2em;
+    padding: 0;
+    list-style-position: inside;
+}
+
+.product-details li {
+    margin-bottom: 1em;
+    font-size: 0.95rem;
+}
+
+/* Knoppen */
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin-top: 3em;
+    
+}
+   
+
+
+.cart-btn, .wish-btn {
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+}
+
+.cart-btn {
+    background-color: #d1a067;
+    color: white;
+    
+}
+
+.cart-btn:hover {
+    background-color: #bc8f5a;
+    box-shadow: 0 4px 12px rgba(209, 160, 103, 0.4);
+}
+
+.wish-btn {
+    background-color: #5b6d3f;
+    color: white;
+}
+    
+
+.wish-btn:hover {
+    background-color: #4a5a33; 
+    box-shadow: 0 4px 12px rgba(91, 109, 63, 0.4);
+}
+
+@media (min-width: 1024px) {
+
+    .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4em;
+        max-width: 1200px;
+        margin: 4em auto;
+        padding: 4em;
+        align-items: start;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    .back-link {
+        grid-column: 1 / -1;
+        margin-bottom: 2em;
+    }
+
+    figure {
+        grid-column: 1;
+        align-items: flex-start;
+        
+    }
+
+    figure img {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    h1,
+    .description,
+    .product-details,
+    .button-group {
+        grid-column: 2;
+        text-align: left;
+    }
+
+    h1 {
+        font-size: 3.5rem;
+        margin-top: 0;
+        margin-bottom: 1em;
+    }
+
+    .description {
+        font-size: 1.1rem;
+    
+    }
+
+    .product-details {
+        margin-top: -15rem;
+    }
+
+    .button-group {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 1em;
+        margin-top: 2em;
+    }
+
+    .cart-btn,
+    .wish-btn {
+        width: auto;
+        padding: 1em 2em;
+    }
+
+}

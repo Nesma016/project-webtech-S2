@@ -1,13 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./css/general.css">
-    <link rel="stylesheet" href="./css/contact.css">
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>contact</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/general.css" />
+    <link rel="stylesheet" href="./css/contact.css" />
+    <link rel="stylesheet"href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <script type="module" src="./js/contact.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  </head>
+  <body>
+    <header>
+      <img src="./assets/logo.jpeg" alt="logo" />
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="search-bar">
+        <input type="text" placeholder="zoeken..." />
+      </div>
+    </header>
+
+      <div id="map"></div>
+
+    <main>
+      <form action="#" method="post">
+        <!-- Naam -->
+        <div class="form-group">
+          <label for="naam">Naam</label>
+          <input type="text" id="naam" name="naam" required />
+        </div>
+
+        
+        <div class="form-group">
+          <label for="email">E-mailadres</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        
+        <div class="form-group">
+          <label for="contactpersoon">Wie wil je contacteren?</label>
+          <select id="contactpersoon" name="contactpersoon" required>
+            <option value="">-- Maak een keuze --</option>
+            <option value="websitebouwer">Websitebouwer</option>
+            <option value="webshop">Verantwoordelijke webshop</option>
+          </select>
+        </div>
+
+        
+        <div class="form-group">
+          <label for="bericht">Je vraag</label>
+          <textarea id="bericht" name="bericht" rows="6" required></textarea>
+        </div>
+
+        
+        <button type="submit">Verzenden</button>
+      </form>
+    </main>
+    <footer>
+      <p>© 2026 Essentiële oliën</p>
+    </footer>
+  </body>
 </html>

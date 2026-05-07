@@ -1,26 +1,129 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>shop</title>
     <link rel="stylesheet" href="./css/reset.css">
     <link rel="stylesheet" href="./css/general.css">
     <link rel="stylesheet" href="./css/shop.css">
+    <link rel="stylesheet" href="./css/home.css">
+    <script type="module" src="./js/script.js"></script>
 </head>
 <body>
-    <header>
-        <img src="./assets/logo.jpeg" alt="logo">
-        <nav>
-            <a href="#">Home</a>
-            <a href="#">Shop</a>
-            <a href="#">Contact</a>
-        </nav>
-        <div class = "search-bar">
-            <input type="text" placeholder="zoeken...">
 
+
+<header>
+    <img src="./assets/logo.jpeg" alt="logo">
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="search-bar">
+    <input type="text" placeholder="zoeken...">
+    </div>
+</header>
+
+<main>
+
+    <section class="products">
+    </section>
+   </section>
+    <section class="products">
+        <div class="product-card"> 
+            <div class="image-wrapper">
+                <img src="./assets/lavender.png" alt="Lavender">
+                <button class="wishlist-btn">❤️</button>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <div class="product-info">
+                <h3>Lavender olie</h3>
+                <span class="price">€14,20</span>
+            </div>
         </div>
-    </header>
-    
+
+        <div class="product-card"> 
+            <div class="image-wrapper">
+                <img src="./assets/lemon.png" alt="Citroen">
+                <button class="wishlist-btn">❤️</button>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <div class="product-info">
+                <h3>Citroen olie</h3>
+                <span class="price">€13,50</span>
+            </div>
+        </div>
+
+        <div class="product-card"> 
+            <div class="image-wrapper">
+                <img src="./assets/eucalyptus.png" alt="Eucalyptus">
+                <button class="wishlist-btn">❤️</button>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <div class="product-info">
+                <h3>Eucalyptus olie</h3>
+                <span class="price">€16,40</span>
+            </div>
+        </div>
+
+        <div class="product-card"> 
+            <div class="image-wrapper">
+                <img src="./assets/pepermunt.png" alt="Pepermunt">
+                <button class="wishlist-btn">❤️</button>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <div class="product-info">
+                <h3>Pepermunt olie</h3>
+                <span class="price">€12,20</span>
+            </div>
+        </div>
+
+        <div class="product-card"> 
+            <div class="image-wrapper">
+                <img src="./assets/rosmary.png" alt="Rosemarijn">
+                <button class="wishlist-btn">❤️</button>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <div class="product-info">
+                <h3>Rosemarijn olie</h3>
+                <span class="price">€9,20</span>
+            </div>
+        </div>
+
+        <div class="product-card"> 
+            <div class="image-wrapper">
+                <img src="./assets/tea tree.png" alt="theeboom">
+                <button class="wishlist-btn">❤️</button>
+                <button class="cart-btn">🛒</button>
+            </div>
+            <div class="product-info">
+                <h3>Theeboom olie</h3>
+                <span class="price">€17,40</span>
+            </div>
+        </div>
+    </section>
+<section class="shopping">
+        <aside class="shopping-cart" id="cart-container">
+            <h2>🛒 Winkelmandje</h2>
+            <div class="cart-items">
+          </div>
+        </aside>
+
+        <aside class="wishlist" id="wishlist-container">
+            <h2>❤️ Wishlist</h2>
+            <div class="wishlist-items">
+        </div>
+        </aside>
+    </section>
+
+
+
+
+</main>
+<footer>
+      <p>© 2026 Essentiële oliën</p>
+    </footer>
 </body>
 </html>
